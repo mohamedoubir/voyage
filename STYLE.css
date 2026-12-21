@@ -1,0 +1,285 @@
+/* ===== RESET & GENERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+section {
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.SECID1 {
+    text-align: center;
+    font-size: 28px;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.SECID2 {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* ===== HEADER ===== */
+#site-header {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    position: sticky;
+    top: 0;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#TEXT3 {
+    font-size: 22px;
+}
+
+nav a.a1 {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a.a1:hover {
+    color: #fbbf24;
+}
+
+/* ===== HERO ===== */
+#hero {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#TEXT0 {
+    color: #fbbf24;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+#TEXT1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+#PAR1 {
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+    font-size: 16px;
+    color: #e2e8f0;
+}
+
+#BOT1,
+#BOT2 {
+    padding: 12px 25px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#BOT1 {
+    background-color: #fbbf24;
+    color: #0f172a;
+}
+
+#BOT2 {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+/* ===== DESTINATIONS & GALERIE ===== */
+#section-destinations,
+#section-gallery,
+#section-why,
+#section-avis,
+#section-media {
+    text-align: center;
+}
+
+.article1,
+.article2,
+.article3,
+#article4,
+.article5 {
+    background: white;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px;
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.IMGRED {
+    border-radius: 6px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.hart {
+    font-size: 12px;
+    color: #d97706;
+    margin-top: 10px;
+}
+
+.H2A {
+    color: #1e3a8a;
+    text-decoration: none;
+    margin: 5px 0;
+}
+
+.PARA {
+    font-size: 14px;
+    color: #555;
+    margin-top: 8px;
+}
+
+.HG {
+    font-size: 16px;
+    text-align: center;
+    margin-top: 10px;
+    color: #1e3a8a;
+}
+
+/* ===== TABLEAU FORMULES ===== */
+#TABLE {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+#TABLE th,
+#TABLE td {
+    padding: 12px 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+#TH {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+.TDC {
+    font-weight: bold;
+    color: #d97706;
+}
+
+/* ===== POURQUOI NOUS CHOISIR & AVIS ===== */
+.H3AR {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.ULAR {
+    margin-left: 20px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+#DLAR dt {
+    font-weight: bold;
+    color: #d97706;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+#DLAR dd {
+    margin-left: 10px;
+    font-size: 13px;
+    color: #555;
+}
+
+.H2ET {
+    color: #fbbf24;
+    font-size: 20px;
+}
+
+.P2H {
+    font-style: italic;
+    font-size: 14px;
+    margin: 10px 0;
+    color: #444;
+}
+
+/* ===== MEDIA & CONTACT ===== */
+.ARIF,
+#ARAUD {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 8px;
+    max-width: 700px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+#REDE,
+#IFR {
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 6px;
+    margin: 10px 0;
+}
+
+#AUD1 {
+    width: 100%;
+    margin: 10px 0;
+}
+
+.PMEDIA {
+    font-size: 13px;
+    color: #666;
+}
+
+#HRCONTACT {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 10px 0;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 30px;
+}
+
+#PFOTER {
+    font-size: 13px;
+    color: #cbd5e1;
+    margin: 10px 0;
+}
+
+#AFO {
+    color: #fbbf24;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
