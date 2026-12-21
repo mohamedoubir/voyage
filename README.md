@@ -33,7 +33,7 @@ voyage/
 
 ## 🚀 Live Demo
 
-[View Live Website](https://voyage-seven-chi.vercel.app/)
+[View Live Website](https://voyage-ob.vercel.app/)
 
 ## 💻 GitHub Repository
 
